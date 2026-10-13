@@ -9,7 +9,8 @@
     "build:single": "tsc -b && vite build --mode single",
     "test": "vitest run",
     "test:qa": "node --experimental-strip-types --experimental-loader ./scripts/ts-loader.mjs --test tests/qa-regressions.node.mjs",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "gate": "npm run typecheck && npm run build && npm test"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.58.0",

@@ -1,0 +1,18 @@
+{
+  "scenario": "merge-disjoint-remote-data",
+  "expected": {
+    "preference": "love",
+    "bought": true,
+    "alwaysGood": [
+      "remoteRecipe"
+    ]
+  },
+  "actual": {
+    "preference": null,
+    "bought": null,
+    "alwaysGood": []
+  }
+}
+{"scenario":"preferences-only-detection","expected":true,"actual":false}
+{"scenario":"replacement-after-prior-reminder","expected":null,"actual":{"key":"2026-10-08:morning:cheese_toast","slot":"morning","title":"ארוחת בוקר","body":"זמן לאכול. לפתוח את הארוחה?"}}
+{"scenario":"incomplete-import-structure","expected":"reject","actual":"accepted"}
